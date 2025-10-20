@@ -1,0 +1,11 @@
+[project]
+name = "Multi-chain"
+authors = []
+description = ""
+telemetry = true
+requirements = []
+analysis = ["check_checker"]
+costs_version = 2
+[contracts.DAO]
+path = "contracts/DAO.clar"
+depends_on = []
